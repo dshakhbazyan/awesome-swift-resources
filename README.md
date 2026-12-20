@@ -15,7 +15,7 @@ A curated list of Swift learning resources, including books, playgrounds, blogs,
 * **The Swift Programming Language** [online documentation](https://docs.swift.org/swift-book/) or [epub](https://docs.swift.org/swift-book/TheSwiftProgrammingLanguageSwift5.epub) (Swift 5)
 * [objc.io](https://www.objc.io/books/) Books
 * [raywenderlich.com](https://store.raywenderlich.com/) Store
-* [Flight School](https://flight.school/) Series (by [@mattt](https://twitter.com/@mattt))
+* [Flight School](https://flight.school/) Series (by [@mattt](https://twitter.com/mattt))
 * [Hacking With Swift](https://www.hackingwithswift.com/store) Store
 
 ## Playgrounds
