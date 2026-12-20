@@ -31,7 +31,7 @@ A curated list of Swift learning resources, including books, playgrounds, blogs,
 * [swift.org](https://swift.org/blog/)
 * [iOS Dev Directory](https://iosdevdirectory.com)
 * [NSHipster](https://nshipster.com)
-* [Swift by Sundell](https://www.swiftbysundell.com//)
+* [Swift by Sundell](https://www.swiftbysundell.com/)
 * [raywenderlich.com](https://www.raywenderlich.com/ios)
 
 ## Conferences
